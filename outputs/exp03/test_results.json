@@ -1,0 +1,167 @@
+{
+    "experiment": "Experiment 03 - Class Weighting",
+    "checkpoint": "checkpoints/exp03_best_model.pth",
+    "epoch": 30,
+    "validation_miou": 0.4521222710609436,
+    "test_loss": 1.0129746373357444,
+    "test_pixel_accuracy": 0.8745686411857605,
+    "test_miou": 0.37337127327919006,
+    "test_samples": 232,
+    "class_results": [
+        {
+            "class_id": 0,
+            "class_name": "Animal",
+            "iou": 0.0
+        },
+        {
+            "class_id": 1,
+            "class_name": "Archway",
+            "iou": 7.7689
+        },
+        {
+            "class_id": 2,
+            "class_name": "Bicyclist",
+            "iou": 49.339
+        },
+        {
+            "class_id": 3,
+            "class_name": "Bridge",
+            "iou": 21.04
+        },
+        {
+            "class_id": 4,
+            "class_name": "Building",
+            "iou": 83.2048
+        },
+        {
+            "class_id": 5,
+            "class_name": "Car",
+            "iou": 75.6423
+        },
+        {
+            "class_id": 6,
+            "class_name": "CartLuggagePram",
+            "iou": 0.5847
+        },
+        {
+            "class_id": 7,
+            "class_name": "Child",
+            "iou": 18.8253
+        },
+        {
+            "class_id": 8,
+            "class_name": "Column_Pole",
+            "iou": 18.4904
+        },
+        {
+            "class_id": 9,
+            "class_name": "Fence",
+            "iou": 44.3594
+        },
+        {
+            "class_id": 10,
+            "class_name": "LaneMkgsDriv",
+            "iou": 51.7656
+        },
+        {
+            "class_id": 11,
+            "class_name": "LaneMkgsNonDriv",
+            "iou": 2.589
+        },
+        {
+            "class_id": 12,
+            "class_name": "Misc_Text",
+            "iou": 25.0629
+        },
+        {
+            "class_id": 13,
+            "class_name": "MotorcycleScooter",
+            "iou": 0.0
+        },
+        {
+            "class_id": 14,
+            "class_name": "OtherMoving",
+            "iou": 36.0312
+        },
+        {
+            "class_id": 15,
+            "class_name": "ParkingBlock",
+            "iou": 41.4456
+        },
+        {
+            "class_id": 16,
+            "class_name": "Pedestrian",
+            "iou": 35.0229
+        },
+        {
+            "class_id": 17,
+            "class_name": "Road",
+            "iou": 89.6519
+        },
+        {
+            "class_id": 18,
+            "class_name": "RoadShoulder",
+            "iou": 18.5749
+        },
+        {
+            "class_id": 19,
+            "class_name": "Sidewalk",
+            "iou": 77.8723
+        },
+        {
+            "class_id": 20,
+            "class_name": "SignSymbol",
+            "iou": 25.5815
+        },
+        {
+            "class_id": 21,
+            "class_name": "Sky",
+            "iou": 92.6333
+        },
+        {
+            "class_id": 22,
+            "class_name": "SUVPickupTruck",
+            "iou": 26.8672
+        },
+        {
+            "class_id": 23,
+            "class_name": "TrafficCone",
+            "iou": 0.0
+        },
+        {
+            "class_id": 24,
+            "class_name": "TrafficLight",
+            "iou": 51.1145
+        },
+        {
+            "class_id": 25,
+            "class_name": "Train",
+            "iou": null
+        },
+        {
+            "class_id": 26,
+            "class_name": "Tree",
+            "iou": 77.0968
+        },
+        {
+            "class_id": 27,
+            "class_name": "Truck_Bus",
+            "iou": 15.6243
+        },
+        {
+            "class_id": 28,
+            "class_name": "Tunnel",
+            "iou": null
+        },
+        {
+            "class_id": 29,
+            "class_name": "VegetationMisc",
+            "iou": 45.0195
+        },
+        {
+            "class_id": 30,
+            "class_name": "Wall",
+            "iou": 51.5689
+        }
+    ]
+}

@@ -1,0 +1,11 @@
+﻿fastapi
+uvicorn[standard]
+python-multipart
+Pillow
+opencv-python
+imageio-ffmpeg
+numpy
+matplotlib
+pandas
+scipy
+segmentation-models-pytorch==0.6.0

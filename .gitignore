@@ -1,0 +1,51 @@
+﻿# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Model checkpoints
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+
+# Dataset
+dataset/raw/
+dataset/CamVid/
+
+# Excluded folders
+test/
+New folder/
+
+# Frontend dependencies and builds
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+build/
+.vite/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+*.tmp
+temp/
+tmp/
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+

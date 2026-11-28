@@ -1,0 +1,4 @@
+experiment,pixel_accuracy,miou
+Exp01,88.9206,34.7134
+Exp02,88.6901,33.5965
+Exp03,87.4565,37.3366
